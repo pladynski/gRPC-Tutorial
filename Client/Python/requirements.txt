@@ -1,0 +1,2 @@
+graft-pypi-calculator-service-hashid-cbf8bk==1.0.0
+websockets>=12

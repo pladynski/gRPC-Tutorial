@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "grpc": "^1.0.0"
+    "@graft/pypi-calculator-service_cbf8bk": "https://grft.dev/package/cf7b4659-caa3-45e4-b399-15a19d0ed553__free/@graft%2fpypi-calculator-service_cbf8bk@1.0.0"
   }
 }
